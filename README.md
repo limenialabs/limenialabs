@@ -77,3 +77,10 @@ A token will never change a verdict. Pass, Hold and Stop are the same for everyo
 Pre-release. Not audited. Do not protect real funds with LIMENIA yet.
 
 LIMENIA does not hold funds. It is a checkpoint, not a vault. A Pass is not an audit, and SIM-TESTED is evidence from simulated runs, not proof. If you find a problem, open a private security advisory on the affected repository instead of a public issue.
+
+## Live mainnet rails
+
+Shared studio contracts on Robinhood Chain (4663), already deployed and
+funded — SliceClaim `0xbdfda35a9ad5d5187aa42ac162faa332f390fe39` and
+AnswerEscrow `0xca2402fc4c50b1617d8d70c2cc495945ea5e2723`. Details in
+[limenia-contracts](https://github.com/limenialabs/limenia-contracts).
