@@ -57,20 +57,28 @@ The overall verdict is the worst of the three: Stop over Hold over Pass.
 
 | Surface | Status | What is real today |
 | --- | --- | --- |
-| Web surface | Built, in maintenance, not public | Runs locally; no website is open to the public yet. |
+| Web surface | Live | https://limenia.xyz |
 | Browser demo | Works without a wallet | Runs in this browser against seeded examples. Nothing is sent to a chain. |
 | Evidence pages | Simulation | Seeded example records only; nothing is published on-chain. |
 | Registry | Simulation-labelled | Example records only. Not real contracts. |
 | Contracts | Live rails + guard spec | Shared mainnet rails deployed and funded; guard specification only, not audited. |
 | On-chain publishing | None | Nothing is published on-chain. |
 | Agent skill | Draft | `SKILL.md` only. No package is published anywhere. |
-| Token | None | No token exists. |
-
-## Token
-
-No token yet. No ticker, no contract address, no sale.
+| Token | Live | Official $LIMENIA on Robinhood Chain (chain 4663): `0x0e827a780ccbd618e220b2b0b4471cbc99c93649`. See Official token — anti-clone below. |
 
 A token will never change a verdict. Pass, Hold and Stop are the same for everyone, holder or not, and holding anything never changes a verdict. Verdicts come from checks and policy, not from a balance.
+
+## Official token — anti-clone
+
+The only official LIMENIA token is **$LIMENIA** on Robinhood Chain (chain 4663):
+
+`0x0e827a780ccbd618e220b2b0b4471cbc99c93649`
+
+- Website: https://limenia.xyz
+- X: https://x.com/limeniahq
+- GitHub: https://github.com/limenialabs
+
+Any other contract address using the LIMENIA name or ticker is not the official token. Always verify the address above character by character before buying or signing. This address is also published on the official website config at https://limenia.xyz/api/config.
 
 ## Security
 
