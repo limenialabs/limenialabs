@@ -30,7 +30,7 @@ One gate, two questions, a verdict before anything is signed.</p>
 | **Hold** | It waits on the sill for the owner to approve or decline. Nothing moves in the meantime. |
 | **Stop** | It does not cross. |
 
-Every verdict arrives with a reason in plain words and a label that says exactly what was checked: **SIM-TESTED** means a rule held in simulated runs; **SOLVER-PROVEN** means a solver proved it for a specific bytecode (none yet); **PLANNED** means not running yet.
+Every verdict arrives with a reason in plain words and a label that says exactly what was checked: **SIM-TESTED** means a rule held in simulated runs; **SOLVER-PROVEN** means a solver proved it for a specific bytecode (none yet); **LIVE RPC** means a read-only check against live chain state; **DECLARED** means fixture-declared, deployment not checked.
 
 ## Three checks
 
@@ -48,10 +48,10 @@ The overall verdict is the worst of the three: Stop over Hold over Pass.
 | --- | --- |
 | `limenia` | Core gate: web surface, browser demo, `/app`, `/verify`, `/docs`, evidence pages and the local Node server. |
 | `limenia-registry` | Evidence registry: record schema and simulation-labelled examples of each verdict. |
-| `limenia-contracts` | On-chain guard spec. Planned: specification only, no deployed contracts, not audited. |
-| `limenia-arena` | Attack arena: rules and record format for break-the-rule and rob-the-agent attempts. Planned; no funded bounty. |
+| `limenia-contracts` | Live mainnet rails (SliceClaim + AnswerEscrow, chain 4663) and the on-chain guard specification. Guard not deployed, not audited. |
+| `limenia-arena` | Attack arena: rules and record format for break-the-rule and rob-the-agent attempts. Not open; no bounty offered. |
 | `limenia-bench` | Open benchmark: hidden-instruction case files and a scoring format that reports false passes separately. |
-| `limenia-skill` | Agent skill pack and Python client. Planned: draft skill only; no package is published. |
+| `limenia-skill` | Draft agent skill. No package is published; nothing to install. |
 
 ## Status
 
@@ -61,9 +61,9 @@ The overall verdict is the worst of the three: Stop over Hold over Pass.
 | Browser demo | Works without a wallet | Runs in this browser against seeded examples. Nothing is sent to a chain. |
 | Evidence pages | Simulation | Seeded example records only; nothing is published on-chain. |
 | Registry | Simulation-labelled | Example records only. Not real contracts. |
-| Contracts | Planned | Not written, not deployed, not audited. |
-| On-chain publishing | Planned | Nothing is published. |
-| Agent skill and Python client | Planned | Not published anywhere. |
+| Contracts | Live rails + guard spec | Shared mainnet rails deployed and funded; guard specification only, not audited. |
+| On-chain publishing | None | Nothing is published on-chain. |
+| Agent skill | Draft | `SKILL.md` only. No package is published anywhere. |
 | Token | None | No token exists. |
 
 ## Token
